@@ -1,0 +1,21 @@
+{
+  "name": "@superset-ui/plugin-chart-abdullah",
+  "version": "1.0.0",
+  "description": "Abdullah - Hello World chart plugin for Apache Superset",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "files": [
+    "lib"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "@superset-ui/core": "^0.16.0 || ^0.17.0 || ^0.18.0"
+  },
+  "devDependencies": {
+    "@types/react": "^16.8.0 || ^17.0.0",
+    "typescript": "^4.0.0"
+  }
+}
